@@ -1,0 +1,1 @@
+{"uuid":"b0b5da8e-4147-40dd-9031-de8a42c72496","name":"Default suite","children":["024a6400-3f29-4616-9193-bb71fbde1529"],"befores":[{"name":"SetUP","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1767711496387,"stop":1767711497712}],"afters":[],"start":1767711496336,"stop":1767711520558}

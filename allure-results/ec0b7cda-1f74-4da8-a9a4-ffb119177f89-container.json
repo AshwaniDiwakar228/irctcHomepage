@@ -1,0 +1,1 @@
+{"uuid":"ec0b7cda-1f74-4da8-a9a4-ffb119177f89","name":"com.Framework.TestCase.TrainSearchTest","children":["f4905e85-248d-4e92-87a4-e69f555e84da"],"befores":[{"name":"BrowserTest","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1767712124721,"stop":1767712128809}],"afters":[],"start":1767712124699,"stop":1767712130542}
